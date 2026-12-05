@@ -193,6 +193,7 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 ### Commercial Platforms
 
 - [Drata](https://drata.com/) - Cloud platform for continuous compliance monitoring and automation. Connects to tech stack for evidence collection. Supports SOC 2, ISO 27001, PCI DSS.
+- [PolicyCortex](https://policycortex.com) - Continuous cloud governance, RMF authorization, and cryptographic SHA3-256 evidence verification across NIST SP 800-53, NIST SP 800-171, CMMC, FedRAMP 20x, SOC 2, OSCAL 1.1.2, and eMASS.
 - [Vanta](https://www.vanta.com/) - Compliance automation platform for SOC 2, ISO 27001. Continuous monitoring with AI-powered questionnaire responses.
 - [Secureframe](https://secureframe.com/) - End-to-end compliance platform for SOC 2, ISO 27001, HIPAA. Includes policy templates, evidence collection, training, auditor coordination.
 - [Kertos](https://www.kertos.io/) - EU-hosted compliance automation platform for GDPR, ISO 27001, NIS2, and the EU AI Act; pairs automated evidence collection and continuous monitoring with in-house compliance experts.
