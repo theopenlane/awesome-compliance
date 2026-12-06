@@ -195,6 +195,7 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 - [Drata](https://drata.com/) - Cloud platform for continuous compliance monitoring and automation. Connects to tech stack for evidence collection. Supports SOC 2, ISO 27001, PCI DSS.
 - [Vanta](https://www.vanta.com/) - Compliance automation platform for SOC 2, ISO 27001. Continuous monitoring with AI-powered questionnaire responses.
 - [Secureframe](https://secureframe.com/) - End-to-end compliance platform for SOC 2, ISO 27001, HIPAA. Includes policy templates, evidence collection, training, auditor coordination.
+- [Estreat](https://estreat.ng/) - Commercial compliance platform for Nigeria's NDPA 2023 and NDPC GAID 2025. Covers RoPA, DPIA, DSAR workflows, 72-hour WAT breach tracking, evidence vault, and Schedule 2 Compliance Audit Return (CAR) preparation for licensed DPCO review. Includes free public [readiness check](https://estreat.ng/readiness/) and [72-hour breach calculator](https://estreat.ng/tools/breach-clock/).
 - [Kertos](https://www.kertos.io/) - EU-hosted compliance automation platform for GDPR, ISO 27001, NIS2, and the EU AI Act; pairs automated evidence collection and continuous monitoring with in-house compliance experts.
 - [Tenable](https://www.tenable.com/) - Cloud-based and On-prem vulnerability and exposure management.
 - [Hyperproof](https://hyperproof.io/) - Compliance operations platform for ongoing risk and compliance management. Workflow automation and continuous control monitoring.
