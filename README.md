@@ -239,11 +239,9 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 
 ### Regulatory Data Sources
 
-#### European Union / Czech Republic
-
-- [Czechia MiCA CASP Register (ČNB & ESMA Open CSV)](https://cryptoczechia.com/cs/vyzkum/registr-mica/) - Machine-readable CC BY 4.0 register of 202 active EU MiCA Crypto-Asset Service Providers serving Czechia (12 direct Czech National Bank licenses + 190 ESMA EU passports), mirrored on [GitHub](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026) and [Hugging Face](https://huggingface.co/datasets/Greatestfroggh/czechia-mica-casp-register-2026-cc-res-01).
-
 Programmatic access to regulatory filings, corporate disclosures, and government registries for KYC/AML due diligence, ESG compliance, disclosure monitoring, and beneficial-owner verification.
+
+- [Czechia MiCA CASP Register (ČNB & ESMA Open CSV)](https://cryptoczechia.com/cs/vyzkum/registr-mica/) - Machine-readable CC BY 4.0 register of 202 active EU MiCA Crypto-Asset Service Providers serving Czechia (12 direct Czech National Bank authorizations + 190 ESMA EU passports), mirrored on [GitHub](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026) with archival snapshot at [Zenodo DOI](https://doi.org/10.5281/zenodo.25097217).
 
 #### United States
 
