@@ -236,6 +236,7 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 - [PRML (Pre-Registered ML Manifest)](https://spec.falsify.dev/v0.1) - Open format binding an ML evaluation claim to a SHA-256 hash before the run, for tamper-evident EU AI Act Article 12/15 evidence. Four byte-equivalent reference implementations; CC BY 4.0.
 - [OpenControl](http://open-control.org/) - YAML-based compliance documentation framework.
 - [Regulations.gov](https://www.regulations.gov/) - US federal regulations repository.
+- [EU Compliance Templates](https://github.com/Qann-Team/eu-compliance-templates) - Open-source (MIT) bilingual English and Dutch starter templates (Markdown and CSV) for ISO 27001, ISO 42001, EU AI Act, NIS2, DORA, GDPR, and EU Packaging EPR / PPWR (2026).
 
 ### Regulatory Data Sources
 
