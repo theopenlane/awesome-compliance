@@ -19,7 +19,6 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
   - [Open Source Platforms](#open-source-platforms)
   - [Commercial Platforms](#commercial-platforms)
   - [Compliance Specifications & Resources](#compliance-specifications--resources)
-  - [Regulatory Data Sources](#regulatory-data-sources)
 
 ## Frameworks & Standards
 
@@ -236,14 +235,6 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 - [PRML (Pre-Registered ML Manifest)](https://spec.falsify.dev/v0.1) - Open format binding an ML evaluation claim to a SHA-256 hash before the run, for tamper-evident EU AI Act Article 12/15 evidence. Four byte-equivalent reference implementations; CC BY 4.0.
 - [OpenControl](http://open-control.org/) - YAML-based compliance documentation framework.
 - [Regulations.gov](https://www.regulations.gov/) - US federal regulations repository.
-
-### Regulatory Data Sources
-
-Programmatic access to regulatory filings, corporate disclosures, and government registries for KYC/AML due diligence, ESG compliance, disclosure monitoring, and beneficial-owner verification.
-
-#### United States
-
-- [FilingFirehose](https://filingfirehose.com) - Risk-scored REST API over SEC EDGAR filings (8-K, 10-K, 10-Q, S-3). Free tier with red-flag classification (going-concern, restatement, cyber, officer departure, dilution) and per-ticker AI analysis reports. Companion open-source classifier at [buried-events-parser](https://github.com/jaablon/buried-events-parser) (MIT). Useful for continuous monitoring of vendor / portfolio-company disclosures and SOX/audit workflow triggers.
 
 ## Contributing
 
