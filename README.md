@@ -236,6 +236,7 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 - [PRML (Pre-Registered ML Manifest)](https://spec.falsify.dev/v0.1) - Open format binding an ML evaluation claim to a SHA-256 hash before the run, for tamper-evident EU AI Act Article 12/15 evidence. Four byte-equivalent reference implementations; CC BY 4.0.
 - [OpenControl](http://open-control.org/) - YAML-based compliance documentation framework.
 - [Regulations.gov](https://www.regulations.gov/) - US federal regulations repository.
+- [Cybersecurity Database](https://www.cybersecuritydatabase.org/) - Free catalogue of cybersecurity laws, regulations, national strategies and standards, organised by country, with a summary and a link to the official text for each record. The metadata are published as JSON and CSV under CC BY 4.0.
 
 ### Regulatory Data Sources
 
