@@ -19,7 +19,6 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
   - [Open Source Platforms](#open-source-platforms)
   - [Commercial Platforms](#commercial-platforms)
   - [Compliance Specifications & Resources](#compliance-specifications--resources)
-  - [Regulatory Data Sources](#regulatory-data-sources)
 
 ## Frameworks & Standards
 
@@ -237,14 +236,6 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 - [OpenControl](http://open-control.org/) - YAML-based compliance documentation framework.
 - [Regulations.gov](https://www.regulations.gov/) - US federal regulations repository.
 - [Cybersecurity Database](https://www.cybersecuritydatabase.org/) - Free catalogue of cybersecurity laws, regulations, national strategies and standards, organised by country, with a summary and a link to the official text for each record. The metadata are published as JSON and CSV under CC BY 4.0.
-
-### Regulatory Data Sources
-
-Programmatic access to regulatory filings, corporate disclosures, and government registries for KYC/AML due diligence, ESG compliance, disclosure monitoring, and beneficial-owner verification.
-
-#### United States
-
-- [FilingFirehose](https://filingfirehose.com) - Risk-scored REST API over SEC EDGAR filings (8-K, 10-K, 10-Q, S-3). Free tier with red-flag classification (going-concern, restatement, cyber, officer departure, dilution) and per-ticker AI analysis reports. Companion open-source classifier at [buried-events-parser](https://github.com/jaablon/buried-events-parser) (MIT). Useful for continuous monitoring of vendor / portfolio-company disclosures and SOX/audit workflow triggers.
 
 ## Contributing
 
