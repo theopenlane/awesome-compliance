@@ -174,6 +174,7 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 - [Steampipe](https://steampipe.io/) - Query cloud and SaaS APIs as SQL tables. Includes compliance mod packs for CIS AWS Foundations, HIPAA, PCI.
 - [OSQuery](https://osquery.io/) - Endpoint monitoring using SQL queries (Linux Foundation). Query running processes, configurations, and compliance-related data across fleet.
 - [Wazuh](https://wazuh.com/) - Open source security platform with SIEM and HIDS capabilities. Provides compliance rule sets for PCI DSS, GDPR, HIPAA with reporting.
+- [zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - Open-source zero-egress GitHub Action for deterministic secret/PII scanning, GDPR/EAA accessibility checks, NIS2/DORA checks, and EN 16931 XRechnung/ZUGFeRD validation (MIT).
 - [CISO Assistant](https://github.com/intuitem/ciso-assistant-community) - Open-source GRC app supporting 40+ frameworks. Manages risks, controls, audits with one-click audit reports.
 - [Comp AI](https://github.com/trycompai/comp) - Open source compliance platform (AGPL-3.0) for SOC 2, ISO 27001, HIPAA, GDPR.
 - [LLM ISO27001](https://github.com/kriss-b/llm-iso27001) - Open-source ISO 27001 (+ 42001 + NIS2) ISMS framework designed to be entirely managed by LLM Agents.
