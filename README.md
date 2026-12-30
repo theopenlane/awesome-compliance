@@ -226,6 +226,7 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 
 ### Compliance Specifications & Resources
 
+- [VPAT 2.5 WCAG 2.1 Checklist Kit](https://github.com/ww1049282751/vpat-2-5-wcag-checklist-kit) - MIT open-source 50-criterion WCAG 2.1 Level A/AA JSON/CSV/Markdown checklist and zero-dependency honest ACR validator for ADA Title II and Section 508 procurement.
 - [AWS Artifact](https://aws.amazon.com/artifact/) - Access AWS compliance reports (SOC, ISO, PCI, etc.).
 - [Azure Compliance](https://learn.microsoft.com/en-us/azure/compliance/) - Microsoft Azure compliance documentation and reports.
 - [GCP Compliance](https://cloud.google.com/security/compliance) - Google Cloud compliance resources and certifications.
