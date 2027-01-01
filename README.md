@@ -223,6 +223,7 @@ This list is intended for **compliance officers, risk managers, auditors, and cy
 - [TrustYourWebsite](https://trustyourwebsite.com) - Deterministic GDPR/cookie scanner for EU and UK SMBs. DOM queries, regex, axe-core, HTTP checks. LLM use restricted to report copy, not the compliance checks themselves.
 - [heygrc](https://heygrc.com/) - GitHub App that reviews pull requests against the compliance frameworks an organization must meet (ISO 27001, SOC 2, GDPR, EU AI Act, and more) and flags control-relevant changes inline, citing the specific control clause. By ISMS Copilot.
 - [FacturaDesk](https://facturadesk.eu/) - Done-for-you Peppol e-invoicing registration for Belgian businesses, ahead of Belgium's mandatory B2B e-invoicing rules. Includes a free public Peppol registration checker.
+- [Determination Data](https://determinationdata.com/statutory-desk/?sku=DD-LINTER-149&gate=certificate&src=gh-pr-awesome-compliance) - Zero-upload counterparty statutory risk screening over 56,037 sealed public-record risk keys (US federal liens and debarment, OSHA/EPA/FDA enforcement, ERISA filings, UK insolvency, cross-border liens). API, MCP server and CLI; returns match/no-match flags and licenses raw rows as one-time packs.
 
 ### Compliance Specifications & Resources
 
